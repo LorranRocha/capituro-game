@@ -1,16 +1,16 @@
 # CAPITURO
 
-*A retro survival horror experience set in the heart of Minas Gerais, Brazil.*
+*A retro survival horror experience*
 
 ## About the Game
 
 CAPITURO is an indie survival horror game inspired by classic PlayStation horror titles such as Resident Evil (1996) and Silent Hill (1999).
 
-Set in the real-world town of Barão de Cocais, Minas Gerais, Brazil, the game combines paranormal investigation, religious horror, Brazilian folklore, and retro 3D graphics.
+The game combines paranormal investigation, religious horror,folklore, and retro 3D graphics.
 
 ## Story
 
-Shortly after midnight, a mysterious fog descends upon the streets of Barão de Cocais.
+Shortly after midnight, a mysterious fog descends upon the streets.
 
 Residents begin reporting supernatural phenomena, unexplained behavior, and disturbing cases of demonic possession. A dark entity known as **Capiroto** wanders through the town, possessing its inhabitants and hunting those who dare to investigate.
 
